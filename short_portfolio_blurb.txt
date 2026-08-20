@@ -1,7 +1,0 @@
-Rayan Commercial Supplies — Integrated Business Analysis Simulation
-
-Investigated a fictional high-growth B2B distributor experiencing severe cash pressure despite rising revenue and stable gross margins. Used SQL, Excel, Power BI and DAX to trace the issue through working capital, customer payment terms, inventory allocation and emergency purchasing.
-
-Key findings included 123% revenue growth while cash fell to 5.8K JOD, 82.5K JOD in slow/no-sale inventory, and 23.25K JOD in emergency purchasing premiums. The final deliverable included an executive Power BI report, root-cause synthesis, stabilization actions, structural recommendations and monitoring controls.
-
-Clearly labeled as simulated work; no real client or company is represented.
