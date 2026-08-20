@@ -1,7 +1,0 @@
-60–90 second project explanation
-
-Rayan’s structural problem was that growth outpaced its working-capital and operating controls. Revenue grew by about 123%, but cash fell to only 5.8K JOD as more money became tied up in receivables and inventory. The growth also shifted toward larger customers with longer payment terms, while supplier payment cycles remained shorter.
-
-The investigation then found inventory and replenishment weaknesses that were increasingly amplified as liquidity deteriorated. About 82.5K JOD of inventory was slow-moving or no-sale, while urgent purchasing created roughly 23.25K JOD in additional cost. Around 64% of that emergency premium was associated with cash-approval delays or supplier credit holds.
-
-The recommendation was to stabilize liquidity first through collections, payment-term review and tighter inventory prioritization, then repair the structural weaknesses in credit approval, inventory planning and cross-department forecasting, and finally establish monitoring thresholds and ownership so the same pattern is detected earlier.
